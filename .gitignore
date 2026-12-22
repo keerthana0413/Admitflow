@@ -1,0 +1,41 @@
+# Java
+*.class
+*.jar
+*.war
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Logs and crash reports
+*.log
+error-log.txt
+hs_err_pid*.log
+replay_pid*.log
+
+# Test reports
+coverage/
+
+# Temporary files
+*.tmp
+*.swp
