@@ -5,7 +5,7 @@ services:
     environment:
       POSTGRES_DB: admitflow
       POSTGRES_USER: admitflow_user
-      POSTGRES_PASSWORD: admitflow_dev_password
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
     ports:
       - "5432:5432"
     volumes:
